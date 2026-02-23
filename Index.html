@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Yuliet López | Portafolio</title>
+
+<style>
+
+body {
+    margin: 0;
+    background-color: #fae0e0; /* color hueso */
+    font-family: "Times New Roman", Times, serif;
+    overflow: hidden;
+}
+
+body {
+    margin: 0;
+    background-image: url("imagenes/5.jpg");
+    background-size: cover;      /* que cubra toda la pantalla */
+    background-position: center; /* que se centre */
+    background-repeat: no-repeat;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* NOMBRE GIGANTE */
+.nombre {
+    font-size: 14vw;
+    font-weight: 900;
+    letter-spacing: -8px;
+    color: #050505;
+    margin: 0;
+    text-align: center;
+    z-index: 1;
+    position: relative;
+}
+
+/* FOTO EN ESQUINA INFERIOR IZQUIERDA */
+.imagen {
+    position: absolute;
+    bottom: -40px;
+    left: -60px;
+    width: 30vw;   /* tamaño grande tipo editorial */
+    z-index: 2;
+}
+
+.imagen img {
+    width: 100%;
+    display: block;
+    filter: grayscale(100%);
+}
+
+/* INFO ABAJO */
+.info {
+    position: absolute;
+    bottom: 40px;
+    width: 100%;
+    text-align: center;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <h1 class="nombre">
+        Portafolio
+    </h1>
+
+    <div class="imagen">
+        <img src="imagenes/img.png" alt="Foto Yuliet">
+    </div>
+
+    <div class="info">
+        Estudiante de Comunicación y Cultura · 55-2145-5685 · yulieetg@gmail.com
+    </div>
+
+</section>
+
+</body>
+</html>
